@@ -1,0 +1,36 @@
+hosts:
+  6047f413-ad53.163cdn-ai.net: 1e1b66e5-1d02-47ca.163cdn-ai.net
+  bc2f95b2-590c-11f1.163cdn-ai.net: 34526c4e-693f-11f11.163cdn-ai.net
+  bc2f95b2-590c-11f2.163cdn-ai.net: 34526c4e-693f-11f12.163cdn-ai.net
+  bc2f95b2-590c-11f3.163cdn-ai.net: 34526c4e-693f-11f13.163cdn-ai.net
+
+dns:
+  enable: true
+  use-hosts: true
+  listen: 127.0.0.1:1053
+  enhanced-mode: fake-ip
+
+  fake-ip-filter:
+    - '*.lan'
+    - '*.local'
+    - '+.163cdn-ai.net'
+
+  default-nameserver:
+    - https://223.5.5.5/dns-query
+    - https://223.6.6.6/dns-query
+
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+
+  proxy-server-nameserver:
+    - udp://127.0.0.1:1053
+
+  nameserver-policy:
+    # e
+    cordell538174.exzxwmrbnedyoldwod.com: https://47.240.81.250:8053/dns-query/98ab5576057278e5336228401e10fc7c3b4ed2707f277606
+
+    # y
+    '*.163cdn-ai.net':
+      - https://223.5.5.5/dns-query
+      - https://doh.pub/dns-query
