@@ -13,6 +13,11 @@ dns:
     - '*.lan'
     - '*.local'
     - '+.163cdn-ai.net'
+    - 'dns.msftncsi.com'
+    - 'www.msftncsi.com'
+    - 'www.msftconnecttest.com'
+    - 'time.*.com'
+    - 'ntp.*.com'
 
   default-nameserver:
     - https://223.5.5.5/dns-query
